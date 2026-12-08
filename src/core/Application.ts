@@ -45,6 +45,9 @@ export class Application extends Base {
         super();
 
         this.renderer = new Renderer();
+        document.body.onclick = () => {
+            this.fire('body_clicked');
+        };
     }
 
     /**

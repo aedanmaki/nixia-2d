@@ -74,7 +74,5 @@ const app = new Nixia.Application();
 app.setDefaultLevel(level);
 app.start();
 
-const audio = new Audio(mus);
-document.body.onclick = function() {
-    audio.play();
-};
+const audio = new Nixia.Sound(mus);
+audio.play();
